@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.peace.prflab",
+      "sha256_cert_fingerprints": [
+        "A1:A4:41:65:94:13:EF:70:8E:7D:D0:A6:29:67:C0:49:77:CF:7F:BF:1D:50:AB:24:CC:DE:2C:B8:34:12:67:28"
+      ]
+    }
+  }
+]
