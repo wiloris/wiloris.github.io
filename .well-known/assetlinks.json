@@ -24,5 +24,20 @@
         "A1:A4:41:65:94:13:EF:70:8E:7D:D0:A6:29:67:C0:49:77:CF:7F:BF:1D:50:AB:24:CC:DE:2C:B8:34:12:67:28"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds",
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "network.peace.app",
+      "sha256_cert_fingerprints": [
+        "8D:D2:01:A9:74:67:0B:D8:D7:E7:88:43:CA:B1:44:C9:0E:C1:22:F6:93:FC:4B:3F:D8:E9:09:F9:F1:A9:BE:DA",
+        "97:C5:5A:DF:DE:04:F0:27:43:2F:E9:E1:DF:3F:8D:BA:20:A0:5D:CF:31:C1:A0:57:C4:07:19:8C:FE:EB:BF:E7",
+        "F1:17:24:37:36:51:1B:E6:A0:91:42:17:C6:8F:9A:65:BE:F6:BD:E0:37:A1:9F:DF:96:14:2A:6B:1F:30:97:92"
+      ]
+    }
   }
 ]
